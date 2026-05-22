@@ -1,0 +1,6 @@
+{
+  "name": "TENNIS BA LAN",
+  "description": "An application that rewrites tennis articles into captivating YouTube video scripts, tailored for Polish audiences, using the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
